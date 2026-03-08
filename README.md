@@ -1,2 +1,1 @@
-# whatsapp-bot
-WhatsApp bot for attendance management - Cloud Edition
+// Your README.md content here
